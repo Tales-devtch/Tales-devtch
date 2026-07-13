@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Tales 👋
 
-<!--
-**Tales-devtch/Tales-devtch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a technology enthusiast from Brazil who enjoys learning through hands-on projects.
 
-Here are some ideas to get you started:
+Currently I'm improving my skills in Java, JavaScript and Artificial Intelligence while building personal software projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+
+- Java
+- JavaScript
+- Git & GitHub
+- Artificial Intelligence
+- Prompt Engineering
+
+## Interests
+
+- Software Development
+- Artificial Intelligence
+- Problem Solving
+- Automation
+- Minecraft Development
+
+## Languages
+
+- Portuguese (Native)
+- English (Intermediate)
+
+## Current Goal
+
+Build practical projects, improve my programming skills and contribute to AI-related work.
